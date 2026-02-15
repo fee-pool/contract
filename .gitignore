@@ -1,0 +1,14 @@
+# 编译产物
+out/
+
+# Foundry 缓存
+cache/
+
+# 部署广播记录
+broadcast/
+
+# 环境变量
+.env
+
+# macOS
+.DS_Store
